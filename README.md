@@ -1,26 +1,32 @@
-# Hookline — playtest builds
+# Hookwright: beta builds
 
-Public download host for **Hookline**, a 2D grapple-hook team shooter (5v5, mid-match body swapping,
-deterministic simulation with rollback netcode). Built with Godot 4.7.2 for **Windows and Linux** (x86_64). **Source code is private.**
+Public download host for **Hookwright**, a 2D team fighter on a grappling hook (5v5, with body swapping in the middle of a
+match). It was called **Hookline** until r22. Built with Godot 4.7.2 for Windows, Linux and macOS. **The source code is private.**
+
+Website: https://hookline-game.com. Discord: https://discord.gg/j8CQS57xqe
 
 ## Download
 
-Grab the archive for your OS from the [Releases page](../../releases/latest) — `Hookline-Windows-*.zip` or
-`Hookline-Linux-*.zip`. Both players must be on the same release; a Windows player and a Linux player from the
-same release can join the same match.
+Take the ZIP for your system from the [latest release](../../releases/latest). From r23 the files are called
+`Hookwright-Windows-*.zip`, `Hookwright-Linux-*.zip` and `Hookwright-macOS-*.zip`. Up to r22 they start with `Hookline-`.
+Players on different systems can play together.
 
-The latest is the 2026-12-12 (r16) beta. Its Linux ZIP was checked file by file but not launched on Linux before
-release; please open an issue if it does not start.
+Coming from Hookline? Your settings, sign in and deeds carry over.
 
 ## Get started
 
-1. Extract the whole archive to a folder. Do not run the game from inside the archive viewer.
-2. Open `Hookline.exe` (Windows) or run `./Hookline.x86_64` (Linux). Keep `Hookline.pck` beside it. No Godot
-   install is needed. On Linux, extract with `unzip` or your file manager so the executable bit survives;
-   otherwise run `chmod +x Hookline.x86_64` first.
-3. Practice mode works alone. If the normal launch reports a graphics-driver error, try `Play-Compatibility.cmd`
-   on Windows or `./Play-Compatibility.sh` on Linux.
-4. Full host/join, port-forwarding and controls instructions are in `READ-ME-FIRST.txt` inside the archive.
+1. Extract the whole ZIP to a folder. Do not run the game inside the ZIP viewer.
+2. Open the game. No Godot install is needed.
+   - **Windows:** `Hookwright.exe`. Keep the `.pck` file and the DLLs beside it. If Windows says it protected your PC, choose
+     More info, then Run anyway.
+   - **Linux:** `./Hookwright.x86_64`. If your extractor dropped the executable bit, run `chmod +x Hookwright.x86_64` first.
+   - **macOS:** `Hookwright.app`. macOS blocks it the first time. Go to System Settings, Privacy & Security, and click Open Anyway.
+3. Sign in with Discord or Google, choose a name, pick "Hall of the Keep" and click Enter. You can also play without an
+   account: solo, by Direct IP or through Steam.
+4. If the normal start reports a graphics driver error, try `Play-Compatibility.cmd` on Windows or `./Play-Compatibility.sh`
+   on Linux.
+
+`READ-ME-FIRST.txt` in the ZIP has the full instructions for hosting, joining and Steam.
 
 ## Controls
 
@@ -29,29 +35,30 @@ release; please open an issue if it does not start.
 | WASD / Space | Move / jump (S drops through one-way platforms) |
 | Ctrl | Crouch (Space while crouched also drops) |
 | Mouse | Aim |
-| Left mouse / E / R / Q | Primary / secondary / ultimate / throw the Venom Bomb (potions apply when picked up) |
-| Hold right mouse | Grapple (release to drop); W/S reel, A/D pump the swing; hold W at the hooked ledge to climb over |
-| 1-9, 0, Tab | Unfold a teammate's icon in the bottom row, take/request/accept that body (free before the round starts) |
+| Left mouse / E / R / Q | Primary / secondary / ultimate / throw the Venom Bomb |
+| Hold right mouse | Grapple (release to drop). W/S reel, A/D pump the swing, hold W at a hooked ledge to climb |
+| 1-9, 0, Tab | Pick a teammate's body, then take it, request it or accept a request |
 | Hold Caps Lock | Scoreboard |
 | F11 or Alt+Enter | Toggle fullscreen |
-| C | Free camera |
-| Hover the PASSIVE cell | Read your class passive and idle-craft item |
-| Escape | Settings (in a match: also LEAVE MATCH) |
+| C | Free camera while spectating |
+| Escape | Menu and settings |
 
-These are the defaults. From r8 every binding can be changed in Settings > Controls. The same tab has
-**Auto-reel while grappling** (off by default): the rope reels in on its own while you hold the grapple button; hold S to pause.
+You can change the bindings in Settings > Controls.
 
 ## Notes
 
-- Multiplayer is ENet over UDP port 7777. The host forwards that port; the joining player does not. On Linux,
-  allow inbound UDP 7777 if you run a local firewall (`sudo ufw allow 7777/udp`).
-- Linux needs a glibc-based x86_64 distribution (Ubuntu 22.04 or newer and equivalents) with Vulkan or
-  OpenGL 3.3 drivers.
-- The builds are unsigned. They change no router or firewall settings.
-- This is an early test build; the independent quality review is still open.
+- Direct IP uses UDP port 7777. The host forwards that port, the joining player does not.
+- Linux needs a glibc-based x86_64 distribution (Ubuntu 22.04 or newer and equivalents) with Vulkan or OpenGL 3.3 drivers.
+- The builds are not signed by a registered developer. They change no router or firewall settings.
+- This is a beta. Things will break.
 
 ## Feedback
 
-Open an issue with the build name, map and classes, who hosted, what you pressed, what happened and what you
-expected. For crashes include `godot.log` from `%APPDATA%\Godot\app_userdata\Hookline\logs\` on Windows or
-`~/.local/share/godot/app_userdata/Hookline/logs/` on Linux.
+Tell us on Discord or open an issue: the version, the map and classes, who hosted, what you pressed, what happened and what
+you expected. For crashes include `godot.log`. The save folder keeps the old name:
+
+- Windows: `%APPDATA%\Godot\app_userdata\Hookline\logs\`
+- Linux: `~/.local/share/godot/app_userdata/Hookline/logs/`
+- macOS: `~/Library/Application Support/Godot/app_userdata/Hookline/logs/`
+
+© 2026 Ali Badran
