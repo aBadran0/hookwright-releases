@@ -3,15 +3,13 @@
 		{"name": "Hall of the Keep", "region": "Frankfurt", "host": "38.60.250.178", "port": 3478, "accounts": true}
 	],
 	"versions": [
+		{"version": "r23", "number": 23, "protocol": 14, "notes": [
+			"Hookline is now called Hookwright. Your settings, sign in and deeds stay"
+		]},
 		{"version": "r22", "number": 22, "protocol": 14, "notes": [
 			"The enemy's champions are on the right of the screen, with their health while your team sees them",
-			"Hookline has a Discord server: find the link on hookline-game.com",
+			"The game has a Discord server: find the link on hookline-game.com",
 			"Minor bug fixes"
-		]},
-		{"version": "r21", "number": 21, "protocol": 13, "notes": [
-			"Sign in with Discord or Google to enter the tavern",
-			"A friends list: see who is online and invite them to your party",
-			"The King's welcome now leads to the training yard and a first lesson"
 		]}
 	]
 }
